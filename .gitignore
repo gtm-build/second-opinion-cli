@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+
+# Usage logs and other logs
+*.jsonl
+*.log
+logs/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Caches
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Streamed run output
+*.work/
