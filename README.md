@@ -142,4 +142,4 @@ The tests run offline with a fake transport and a plainly fake key. They block n
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Adnan Ashraf.
 
-Last updated: 2026-11-11
+Last updated: 2026-12-02
